@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulbify | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i data-lucide="lightbulb"></i>
+            </div>
+            <h2>Bulbify<span>.</span></h2>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-link active">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="create.html" class="nav-link">
+                <i data-lucide="plus-circle"></i>
+                <span>Add New Bulb</span>
+            </a>
+
+            <a href="updatedd.html" class="nav-link">
+                <i data-lucide="edit-3"></i>
+                <span>Update Bulb</span>
+            </a>
+
+            <a href="delete.html" class="nav-link">
+                <i data-lucide="trash-2"></i>
+                <span>Delete Bulb</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-profile">
+                <div class="profile-avatar">A</div>
+                <div>
+                    <h4>Administrator</h4>
+                    <p>Bulbify Admin</p>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Pages / Dashboard</p>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="topbar-right">
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="currentDate"></span>
+                </div>
+
+                <div class="notification">
+                    <i data-lucide="bell"></i>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <div>
+                <p class="welcome-label">WELCOME BACK</p>
+                <h1>Manage Your Bulb Inventory</h1>
+                <p class="welcome-description">
+                    Track, organize and manage your lighting products
+                    all in one place.
+                </p>
+            </div>
+
+            <a href="create.html" class="primary-btn">
+                <i data-lucide="plus"></i>
+                Add New Bulb
+            </a>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon amber">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+                    <span class="stat-tag">Inventory</span>
+                </div>
+                <h2 id="totalBulbs">0</h2>
+                <p>Total Bulbs</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon blue">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <span class="stat-tag">Companies</span>
+                </div>
+                <h2 id="totalBrands">0</h2>
+                <p>Total Brands</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon green">
+                        <i data-lucide="star"></i>
+                    </div>
+                    <span class="stat-tag">Performance</span>
+                </div>
+                <h2 id="averageRating">0.0</h2>
+                <p>Average Rating</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon purple">
+                        <i data-lucide="wallet"></i>
+                    </div>
+                    <span class="stat-tag">Value</span>
+                </div>
+                <h2 id="inventoryValue">Rs. 0</h2>
+                <p>Inventory Value</p>
+            </div>
+
+        </section>
+
+        <!-- Inventory Table -->
+        <section class="inventory-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Bulb Inventory</h2>
+                    <p>Manage all your lighting products</p>
+                </div>
+
+                <a href="create.html" class="outline-btn">
+                    <i data-lucide="plus"></i>
+                    Add Bulb
+                </a>
+            </div>
+
+            <!-- Search -->
+            <div class="table-toolbar">
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by bulb name or ID..."
+                    >
+                </div>
+
+                <select id="typeFilter">
+                    <option value="">All Types</option>
+                    <option value="LED">LED</option>
+                    <option value="CFL">CFL</option>
+                    <option value="Halogen">Halogen</option>
+                    <option value="Incandescent">Incandescent</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Bulb ID</th>
+                            <th>Bulb Name</th>
+                            <th>Color</th>
+                            <th>Rating</th>
+                            <th>Company</th>
+                            <th>Price</th>
+                            <th>Wattage</th>
+                            <th>Bulb Type</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="bulbTableBody">
+                        <!-- JavaScript will display bulbs here -->
+                    </tbody>
+                </table>
+
+                <div id="emptyState" class="empty-state">
+                    <i data-lucide="package-open"></i>
+                    <h3>No Bulbs Found</h3>
+                    <p>Add your first bulb to start managing inventory.</p>
+                    <a href="create.html" class="primary-btn">
+                        Add Your First Bulb
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 Bulbify. All rights reserved.</p>
+            <p>Smart Inventory Management</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

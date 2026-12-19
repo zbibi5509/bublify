@@ -1,0 +1,404 @@
+
+/* =========================
+   BULBIFY DASHBOARD
+   SAGE GREEN THEME
+========================= */
+
+/* Welcome Section */
+
+.welcome-section {
+    margin: 28px 0;
+    padding: 28px 30px;
+    background: linear-gradient(120deg, #E8EEE3, #F5F4EC);
+    border: 1px solid #DCE5D8;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.welcome-label {
+    color: #52634F;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.welcome-section h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #343D33;
+    margin-bottom: 9px;
+}
+
+.welcome-description {
+    color: #858D80;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Statistics Cards */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E5DA;
+    padding: 22px;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 25px rgba(52, 69, 54, 0.07);
+    border-color: #C5D2BF;
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.stat-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.stat-icon i {
+    width: 21px;
+    height: 21px;
+}
+
+/* Statistics Icon Colors */
+
+.amber {
+    background: #F0EDE0;
+    color: #8C8864;
+}
+
+.blue {
+    background: #E8EEE9;
+    color: #668477;
+}
+
+.green {
+    background: #E3EDE1;
+    color: #64866A;
+}
+
+.purple {
+    background: #EEEAEF;
+    color: #87778E;
+}
+
+.stat-tag {
+    font-size: 10px;
+    color: #858D80;
+    background: #F5F6F1;
+    padding: 6px 9px;
+    border-radius: 20px;
+}
+
+.stat-card h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #343D33;
+    margin-bottom: 7px;
+}
+
+.stat-card > p {
+    color: #858D80;
+    font-size: 12px;
+}
+
+/* Inventory Section */
+
+.inventory-section {
+    background: #FFFFFF;
+    border: 1px solid #E2E5DA;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 18px rgba(52, 69, 54, 0.025);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.section-header h2 {
+    font-size: 18px;
+    color: #343D33;
+    margin-bottom: 7px;
+}
+
+.section-header p {
+    font-size: 11px;
+    color: #858D80;
+}
+
+/* Search and Filter */
+
+.table-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 300px;
+    padding: 11px 13px;
+    border: 1px solid #E2E5DA;
+    border-radius: 9px;
+    background: #FAFBF8;
+    transition: 0.25s ease;
+}
+
+.search-box:focus-within {
+    border-color: #82947A;
+    box-shadow: 0 0 0 3px rgba(130, 148, 122, 0.10);
+}
+
+.search-box i {
+    width: 17px;
+    color: #82947A;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 11px;
+    background: transparent;
+    color: #343D33;
+}
+
+.search-box input::placeholder {
+    color: #A3AA9F;
+}
+
+.table-toolbar select {
+    padding: 11px 14px;
+    border: 1px solid #E2E5DA;
+    border-radius: 9px;
+    outline: none;
+    color: #52634F;
+    background: #FFFFFF;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.table-toolbar select:focus {
+    border-color: #82947A;
+}
+
+/* Table */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #EFF2EA;
+}
+
+th {
+    padding: 15px 12px;
+    color: #657260;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+    border-bottom: 1px solid #E2E5DA;
+}
+
+td {
+    padding: 16px 12px;
+    font-size: 11px;
+    color: #4B534D;
+    border-bottom: 1px solid #F0F1EB;
+    white-space: nowrap;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #F7F9F4;
+}
+
+.bulb-id {
+    color: #52634F;
+    font-weight: 700;
+}
+
+.rating {
+    color: #A18D59;
+    font-weight: 700;
+}
+
+/* Type Badge */
+
+.type-badge {
+    display: inline-block;
+    background: #E8EEE3;
+    color: #52634F;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* Action Buttons */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-btn {
+    width: 31px;
+    height: 31px;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F0F2EC;
+    color: #657260;
+    transition: 0.2s ease;
+}
+
+.action-btn i {
+    width: 14px;
+    height: 14px;
+}
+
+.action-btn.edit {
+    background: #E8EEE9;
+    color: #668477;
+}
+
+.action-btn.delete {
+    background: #F7EAE7;
+    color: #C87570;
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+/* Empty State */
+
+.empty-state {
+    text-align: center;
+    padding: 50px 15px;
+    display: none;
+}
+
+.empty-state i {
+    width: 43px;
+    height: 43px;
+    color: #A5B19F;
+    margin-bottom: 15px;
+}
+
+.empty-state h3 {
+    font-size: 16px;
+    color: #343D33;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    font-size: 11px;
+    color: #858D80;
+    margin-bottom: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    .welcome-section h1 {
+        font-size: 21px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .stat-card h2 {
+        font-size: 21px;
+    }
+
+    .stat-tag {
+        display: none;
+    }
+
+    .inventory-section {
+        padding: 15px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+    }
+
+    .table-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+}

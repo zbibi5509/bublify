@@ -1,0 +1,368 @@
+
+/* =====================================
+   BULBIFY - DELETE PAGE CSS
+   Sage Green + Warm Ivory Theme
+===================================== */
+
+/* Delete Heading */
+.delete-heading {
+    background: linear-gradient(120deg, #E8EEE3, #F5F4EC);
+    border: 1px solid #E2E5DA;
+    border-radius: 18px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.welcome-label {
+    color: #52634F;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.delete-heading h1 {
+    font-size: 28px;
+    color: #343D33;
+    margin: 10px 0;
+}
+
+.delete-heading p {
+    color: #858D80;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.delete-heading-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: #DCE5D8;
+    color: #52634F;
+    display: grid;
+    place-items: center;
+}
+
+.delete-heading-icon i {
+    width: 30px;
+    height: 30px;
+}
+
+/* Search and Details Cards */
+.delete-search-card,
+.delete-details-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E5DA;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(53, 69, 54, 0.04);
+}
+
+/* Card Heading */
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.card-heading h2 {
+    color: #343D33;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.card-heading p {
+    color: #858D80;
+    font-size: 12px;
+}
+
+.heading-icon {
+    width: 43px;
+    height: 43px;
+    background: #E8EEE3;
+    color: #52634F;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+/* Search Form */
+.search-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.input-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.input-group label {
+    display: block;
+    color: #52634F;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.search-form input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #E2E5DA;
+    border-radius: 9px;
+    outline: none;
+    font: inherit;
+    font-size: 13px;
+    color: #343D33;
+    background: #FFFFFF;
+    transition: 0.3s;
+}
+
+.search-form input:focus {
+    border-color: #82947A;
+    box-shadow: 0 0 0 3px rgba(130, 148, 122, 0.13);
+}
+
+.search-form input::placeholder {
+    color: #A1A89C;
+}
+
+.find-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 20px;
+    background: #82947A;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.find-button:hover {
+    background: #52634F;
+    transform: translateY(-2px);
+}
+
+/* Messages */
+.message {
+    font-size: 13px;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+.error-message {
+    color: #C87570;
+}
+
+.success-message {
+    color: #64866A;
+}
+
+/* Details Section */
+.delete-details-card[hidden] {
+    display: none !important;
+}
+
+.delete-details-card {
+    animation: showDetails 0.35s ease;
+}
+
+@keyframes showDetails {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.detail-item {
+    background: #F5F4EC;
+    border: 1px solid #E2E5DA;
+    border-radius: 10px;
+    padding: 16px;
+    min-width: 0;
+    transition: 0.3s;
+}
+
+.detail-item:hover {
+    border-color: #82947A;
+    background: #E8EEE3;
+}
+
+.detail-item span {
+    display: block;
+    color: #858D80;
+    font-size: 11px;
+    margin-bottom: 9px;
+}
+
+.detail-item strong {
+    display: block;
+    color: #343D33;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* Warning Box */
+.delete-warning {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F8EFEB;
+    border: 1px solid #EAD9D2;
+    color: #A85F55;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 22px;
+}
+
+.delete-warning > i {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.delete-warning h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.delete-warning p {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Action Buttons */
+.delete-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.cancel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border: 1px solid #E2E5DA;
+    background: #FFFFFF;
+    color: #52634F;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.cancel-button:hover {
+    background: #E8EEE3;
+    border-color: #82947A;
+}
+
+.confirm-delete-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border: none;
+    background: #C87570;
+    color: white;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.confirm-delete-button:hover {
+    background: #A85F5A;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+    margin-top: 25px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+    .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .delete-heading {
+        padding: 22px;
+    }
+
+    .delete-heading h1 {
+        font-size: 23px;
+    }
+
+    .delete-heading-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .delete-search-card,
+    .delete-details-card {
+        padding: 18px;
+    }
+
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .find-button {
+        width: 100%;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .delete-actions {
+        flex-direction: column-reverse;
+    }
+
+    .delete-actions button,
+    .delete-actions a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .delete-warning {
+        align-items: flex-start;
+    }
+}

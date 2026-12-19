@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delete Bulb | Bulbify</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/delete.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i data-lucide="lightbulb"></i>
+                <span>Bulbify</span>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="index.html" class="nav-link">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="create.html" class="nav-link">
+                    <i data-lucide="plus-circle"></i>
+                    <span>Add New Bulb</span>
+                </a>
+
+                <a href="updatedd.html" class="nav-link">
+                    <i data-lucide="edit"></i>
+                    <span>Update Bulb</span>
+                </a>
+
+                <a href="delete.html" class="nav-link active">
+                    <i data-lucide="trash-2"></i>
+                    <span>Delete Bulb</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="admin-profile">
+
+                    <div class="admin-avatar">A</div>
+
+                    <div>
+                        <h4>Admin</h4>
+                        <p>Inventory Manager</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Delete Bulb</h2>
+                    <p>Remove a bulb from your inventory.</p>
+                </div>
+
+                <div class="topbar-right">
+                    <span id="currentDate"></span>
+                </div>
+
+            </header>
+
+
+            <!-- Page Heading -->
+            <section class="delete-heading">
+
+                <div>
+
+                    <span class="welcome-label">
+                        INVENTORY MANAGEMENT
+                    </span>
+
+                    <h1>Delete Bulb</h1>
+
+                    <p>
+                        Search for a bulb using its unique ID
+                        and remove it from your inventory.
+                    </p>
+
+                </div>
+
+                <div class="delete-heading-icon">
+                    <i data-lucide="trash-2"></i>
+                </div>
+
+            </section>
+
+
+            <!-- Search Section -->
+            <section class="delete-search-card">
+
+                <div class="card-heading">
+
+                    <div class="heading-icon">
+                        <i data-lucide="search"></i>
+                    </div>
+
+                    <div>
+                        <h2>Find Bulb</h2>
+                        <p>Enter the Bulb ID to find your bulb.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="search-form">
+
+                    <div class="input-group">
+
+                        <label for="searchBulbId">
+                            Bulb Unique ID
+                        </label>
+
+                        <input
+                            type="text"
+                            id="searchBulbId"
+                            placeholder="Example: BLB-001"
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="findBulbBtn"
+                        class="find-button"
+                    >
+
+                        <i data-lucide="search"></i>
+                        Find Bulb
+
+                    </button>
+
+                </div>
+
+
+                <p id="searchMessage" class="message"></p>
+
+            </section>
+
+
+            <!-- Bulb Details Section -->
+            <section
+                id="deleteDetails"
+                class="delete-details-card"
+                hidden
+            >
+
+                <div class="card-heading">
+
+                    <div class="heading-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+
+                    <div>
+                        <h2>Bulb Details</h2>
+                        <p>Review the selected bulb before deleting.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Details Grid -->
+                <div class="details-grid">
+
+                    <div class="detail-item">
+                        <span>Bulb ID</span>
+                        <strong id="detailId">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Bulb Name</span>
+                        <strong id="detailName">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Bulb Color</span>
+                        <strong id="detailColor">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Rating</span>
+                        <strong id="detailRating">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Company / Brand</span>
+                        <strong id="detailCompany">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Price</span>
+                        <strong id="detailPrice">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Wattage</span>
+                        <strong id="detailWattage">-</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Bulb Type</span>
+                        <strong id="detailType">-</strong>
+                    </div>
+
+                </div>
+
+
+                <!-- Warning -->
+                <div class="delete-warning">
+
+                    <i data-lucide="alert-triangle"></i>
+
+                    <div>
+
+                        <h3>Warning!</h3>
+
+                        <p>
+                            This action will permanently remove the selected
+                            bulb from this browser's inventory.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Action Buttons -->
+                <div class="delete-actions">
+
+                    <a href="index.html" class="cancel-button">
+                        Cancel
+                    </a>
+
+
+                    <button
+                        type="button"
+                        id="confirmDeleteBtn"
+                        class="confirm-delete-button"
+                    >
+
+                        <i data-lucide="trash-2"></i>
+                        Delete Bulb
+
+                    </button>
+
+                </div>
+
+
+                <p id="deleteMessage" class="message"></p>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="footer">
+
+                <p>© 2026 Bulbify. All rights reserved.</p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript Files -->
+    <script src="js/storage.js"></script>
+    <script src="js/delete.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

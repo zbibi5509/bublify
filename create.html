@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bulbify | Add New Bulb</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/create.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i data-lucide="lightbulb"></i>
+            </div>
+            <h2>Bulbify<span>.</span></h2>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="create.html" class="nav-link active">
+                <i data-lucide="plus-circle"></i>
+                <span>Add New Bulb</span>
+            </a>
+
+            <a href="updatedd.html" class="nav-link">
+                <i data-lucide="edit-3"></i>
+                <span>Update Bulb</span>
+            </a>
+
+            <a href="delete.html" class="nav-link">
+                <i data-lucide="trash-2"></i>
+                <span>Delete Bulb</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-profile">
+                <div class="profile-avatar">A</div>
+                <div>
+                    <h4>Administrator</h4>
+                    <p>Bulbify Admin</p>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Pages / Add New Bulb</p>
+                <h2>Add New Bulb</h2>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="date-display">
+                    <i data-lucide="calendar-days"></i>
+                    <span id="currentDate"></span>
+                </div>
+
+                <div class="notification">
+                    <i data-lucide="bell"></i>
+                    <span></span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Page Heading -->
+        <section class="form-heading">
+
+            <div>
+                <p class="welcome-label">INVENTORY MANAGEMENT</p>
+                <h1>Add a New Bulb</h1>
+
+                <p>
+                    Enter the product information below
+                    to add a bulb to your inventory.
+                </p>
+            </div>
+
+            <div class="heading-icon">
+                <i data-lucide="lightbulb"></i>
+            </div>
+
+        </section>
+
+        <!-- Form Section -->
+        <section class="form-container">
+
+            <div class="form-title">
+                <div>
+                    <h2>Bulb Information</h2>
+                    <p>Complete all required product details.</p>
+                </div>
+
+                <span class="required-note">* Required fields</span>
+            </div>
+
+            <form id="createBulbForm">
+
+                <!-- Bulb ID -->
+                <div class="form-group">
+                    <label for="bulbId">
+                        Bulb ID <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="bulbId"
+                        name="bulbId"
+                        placeholder="Enter Bulb ID (e.g. BLB-001)"
+                        required
+                    >
+
+                    <small>Enter a unique ID for your bulb.</small>
+                </div>
+
+                <!-- Bulb Name -->
+                <div class="form-group">
+                    <label for="bulbName">
+                        Bulb Name <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="bulbName"
+                        name="bulbName"
+                        placeholder="Example: Premium LED Bulb"
+                        required
+                        maxlength="60"
+                    >
+                </div>
+
+                <!-- Bulb Color -->
+                <div class="form-group">
+                    <label for="bulbColor">
+                        Bulb Color <span>*</span>
+                    </label>
+
+                    <select id="bulbColor" name="bulbColor" required>
+                        <option value="">Select bulb color</option>
+                        <option value="Warm White">Warm White</option>
+                        <option value="Cool White">Cool White</option>
+                        <option value="Daylight">Daylight</option>
+                        <option value="Yellow">Yellow</option>
+                        <option value="Blue">Blue</option>
+                        <option value="RGB">RGB</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Rating -->
+                <div class="form-group">
+                    <label for="bulbRating">
+                        Rating <span>*</span>
+                    </label>
+
+                    <select id="bulbRating" name="bulbRating" required>
+                        <option value="">Select rating</option>
+                        <option value="1">1 Star</option>
+                        <option value="2">2 Stars</option>
+                        <option value="3">3 Stars</option>
+                        <option value="4">4 Stars</option>
+                        <option value="5">5 Stars</option>
+                    </select>
+                </div>
+
+                <!-- Company -->
+                <div class="form-group">
+                    <label for="bulbCompany">
+                        Company / Brand <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="bulbCompany"
+                        name="bulbCompany"
+                        placeholder="Example: Philips"
+                        required
+                        maxlength="50"
+                    >
+                </div>
+
+                <!-- Price -->
+                <div class="form-group">
+                    <label for="bulbPrice">
+                        Price (PKR) <span>*</span>
+                    </label>
+
+                    <input
+                        type="number"
+                        id="bulbPrice"
+                        name="bulbPrice"
+                        placeholder="Enter price"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <!-- Wattage -->
+                <div class="form-group">
+                    <label for="bulbWattage">
+                        Wattage (W) <span>*</span>
+                    </label>
+
+                    <input
+                        type="number"
+                        id="bulbWattage"
+                        name="bulbWattage"
+                        placeholder="Example: 12"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <!-- Bulb Type -->
+                <div class="form-group">
+                    <label for="bulbType">
+                        Bulb Type <span>*</span>
+                    </label>
+
+                    <select id="bulbType" name="bulbType" required>
+                        <option value="">Select bulb type</option>
+                        <option value="LED">LED</option>
+                        <option value="CFL">CFL</option>
+                        <option value="Halogen">Halogen</option>
+                        <option value="Incandescent">Incandescent</option>
+                    </select>
+                </div>
+
+                <!-- Form Buttons -->
+                <div class="form-actions">
+
+                    <button type="reset" class="reset-btn">
+                        <i data-lucide="rotate-ccw"></i>
+                        Reset Form
+                    </button>
+
+                    <button type="submit" class="primary-btn">
+                        <i data-lucide="save"></i>
+                        Save Bulb
+                    </button>
+
+                </div>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 Bulbify. All rights reserved.</p>
+            <p>Smart Inventory Management</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JavaScript Files -->
+<script src="js/storage.js"></script>
+<script src="js/create.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
